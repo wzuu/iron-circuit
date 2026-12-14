@@ -1,0 +1,5479 @@
+{
+  "node": "v24.22.3",
+  "initial": {
+    "type": 0,
+    "plan": 0,
+    "heal": 20,
+    "dodge": 1,
+    "skin": 0,
+    "slots": [
+      2,
+      1,
+      1
+    ]
+  },
+  "pilots": [
+    {
+      "name": "锈钉",
+      "type": 0,
+      "plan": 2,
+      "rating": 850,
+      "slots": [
+        2,
+        0,
+        2
+      ],
+      "heal": 10,
+      "dodge": 0,
+      "skin": 0
+    },
+    {
+      "name": "赤狐",
+      "type": 0,
+      "plan": 2,
+      "rating": 960,
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "heal": 10,
+      "dodge": 1,
+      "skin": 0
+    },
+    {
+      "name": "重锤",
+      "type": 1,
+      "plan": 0,
+      "rating": 1050,
+      "slots": [
+        0,
+        3,
+        1
+      ],
+      "heal": 20,
+      "dodge": 2,
+      "skin": 0
+    },
+    {
+      "name": "飞隼",
+      "type": 2,
+      "plan": 0,
+      "rating": 1140,
+      "slots": [
+        3,
+        1,
+        0
+      ],
+      "heal": 20,
+      "dodge": 0,
+      "skin": 0
+    },
+    {
+      "name": "夜枭",
+      "type": 0,
+      "plan": 1,
+      "rating": 1240,
+      "slots": [
+        1,
+        2,
+        1
+      ],
+      "heal": 65,
+      "dodge": 1,
+      "skin": 0
+    },
+    {
+      "name": "熔炉",
+      "type": 1,
+      "plan": 2,
+      "rating": 1350,
+      "slots": [
+        3,
+        0,
+        1
+      ],
+      "heal": 10,
+      "dodge": 2,
+      "skin": 0
+    }
+  ],
+  "rows": [
+    {
+      "rules": 1,
+      "seed": 12001,
+      "swap": false,
+      "opponent": "锈钉",
+      "winner": 0,
+      "score": [
+        27,
+        8
+      ],
+      "seconds": 90,
+      "firstCapture": 7,
+      "changes": 7,
+      "stats": [
+        {
+          "damage": 880,
+          "kills": 8,
+          "items": 4,
+          "inside": 1775
+        },
+        {
+          "damage": 783,
+          "kills": 4,
+          "items": 0,
+          "inside": 1156
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12001,
+      "swap": true,
+      "opponent": "锈钉",
+      "winner": 0,
+      "score": [
+        25,
+        8
+      ],
+      "seconds": 90,
+      "firstCapture": 7,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 880,
+          "kills": 8,
+          "items": 3,
+          "inside": 1799
+        },
+        {
+          "damage": 731,
+          "kills": 4,
+          "items": 0,
+          "inside": 1081
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12002,
+      "swap": false,
+      "opponent": "锈钉",
+      "winner": 0,
+      "score": [
+        30,
+        6
+      ],
+      "seconds": 83.76666666666667,
+      "firstCapture": 8.566666666666666,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 880,
+          "kills": 8,
+          "items": 5,
+          "inside": 1569
+        },
+        {
+          "damage": 812,
+          "kills": 4,
+          "items": 0,
+          "inside": 938
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12002,
+      "swap": true,
+      "opponent": "锈钉",
+      "winner": 0,
+      "score": [
+        19,
+        6
+      ],
+      "seconds": 90,
+      "firstCapture": 28.5,
+      "changes": 5,
+      "stats": [
+        {
+          "damage": 880,
+          "kills": 8,
+          "items": 2,
+          "inside": 1632
+        },
+        {
+          "damage": 772,
+          "kills": 5,
+          "items": 0,
+          "inside": 1174
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12003,
+      "swap": false,
+      "opponent": "锈钉",
+      "winner": 0,
+      "score": [
+        26,
+        9
+      ],
+      "seconds": 90,
+      "firstCapture": 6.9,
+      "changes": 7,
+      "stats": [
+        {
+          "damage": 880,
+          "kills": 8,
+          "items": 2,
+          "inside": 1618
+        },
+        {
+          "damage": 743,
+          "kills": 5,
+          "items": 0,
+          "inside": 1135
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12003,
+      "swap": true,
+      "opponent": "锈钉",
+      "winner": 0,
+      "score": [
+        27,
+        8
+      ],
+      "seconds": 90,
+      "firstCapture": 6.9,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 880,
+          "kills": 8,
+          "items": 3,
+          "inside": 1791
+        },
+        {
+          "damage": 702,
+          "kills": 4,
+          "items": 0,
+          "inside": 1087
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12004,
+      "swap": false,
+      "opponent": "锈钉",
+      "winner": 0,
+      "score": [
+        30,
+        6
+      ],
+      "seconds": 84.93333333333334,
+      "firstCapture": 8.233333333333333,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 880,
+          "kills": 8,
+          "items": 3,
+          "inside": 1644
+        },
+        {
+          "damage": 708,
+          "kills": 4,
+          "items": 0,
+          "inside": 968
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12004,
+      "swap": true,
+      "opponent": "锈钉",
+      "winner": 0,
+      "score": [
+        27,
+        6
+      ],
+      "seconds": 90,
+      "firstCapture": 18.366666666666667,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 909,
+          "kills": 8,
+          "items": 4,
+          "inside": 1797
+        },
+        {
+          "damage": 789,
+          "kills": 4,
+          "items": 0,
+          "inside": 1044
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12005,
+      "swap": false,
+      "opponent": "锈钉",
+      "winner": 0,
+      "score": [
+        25,
+        8
+      ],
+      "seconds": 90,
+      "firstCapture": 7.5,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 880,
+          "kills": 8,
+          "items": 5,
+          "inside": 1783
+        },
+        {
+          "damage": 812,
+          "kills": 4,
+          "items": 0,
+          "inside": 1161
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12005,
+      "swap": true,
+      "opponent": "锈钉",
+      "winner": 0,
+      "score": [
+        26,
+        8
+      ],
+      "seconds": 90,
+      "firstCapture": 7.6,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 880,
+          "kills": 8,
+          "items": 4,
+          "inside": 1783
+        },
+        {
+          "damage": 760,
+          "kills": 4,
+          "items": 0,
+          "inside": 1140
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12006,
+      "swap": false,
+      "opponent": "锈钉",
+      "winner": 0,
+      "score": [
+        30,
+        4
+      ],
+      "seconds": 70.63333333333334,
+      "firstCapture": 7.566666666666666,
+      "changes": 4,
+      "stats": [
+        {
+          "damage": 770,
+          "kills": 7,
+          "items": 3,
+          "inside": 1407
+        },
+        {
+          "damage": 615,
+          "kills": 3,
+          "items": 0,
+          "inside": 745
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12006,
+      "swap": true,
+      "opponent": "锈钉",
+      "winner": 0,
+      "score": [
+        28,
+        7
+      ],
+      "seconds": 90,
+      "firstCapture": 7.666666666666667,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 880,
+          "kills": 8,
+          "items": 4,
+          "inside": 1778
+        },
+        {
+          "damage": 754,
+          "kills": 4,
+          "items": 0,
+          "inside": 1100
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12007,
+      "swap": false,
+      "opponent": "锈钉",
+      "winner": 0,
+      "score": [
+        21,
+        7
+      ],
+      "seconds": 90,
+      "firstCapture": 8.4,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 857,
+          "kills": 7,
+          "items": 3,
+          "inside": 1689
+        },
+        {
+          "damage": 766,
+          "kills": 5,
+          "items": 0,
+          "inside": 1276
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12007,
+      "swap": true,
+      "opponent": "锈钉",
+      "winner": 0,
+      "score": [
+        30,
+        4
+      ],
+      "seconds": 82.1,
+      "firstCapture": 16.8,
+      "changes": 4,
+      "stats": [
+        {
+          "damage": 880,
+          "kills": 8,
+          "items": 2,
+          "inside": 1374
+        },
+        {
+          "damage": 801,
+          "kills": 5,
+          "items": 0,
+          "inside": 900
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12008,
+      "swap": false,
+      "opponent": "锈钉",
+      "winner": 0,
+      "score": [
+        25,
+        8
+      ],
+      "seconds": 90,
+      "firstCapture": 7.433333333333334,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 880,
+          "kills": 8,
+          "items": 3,
+          "inside": 1789
+        },
+        {
+          "damage": 737,
+          "kills": 4,
+          "items": 0,
+          "inside": 1139
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12008,
+      "swap": true,
+      "opponent": "锈钉",
+      "winner": 0,
+      "score": [
+        25,
+        8
+      ],
+      "seconds": 90,
+      "firstCapture": 7.633333333333334,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 880,
+          "kills": 8,
+          "items": 4,
+          "inside": 1771
+        },
+        {
+          "damage": 760,
+          "kills": 4,
+          "items": 0,
+          "inside": 1112
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12009,
+      "swap": false,
+      "opponent": "锈钉",
+      "winner": 0,
+      "score": [
+        30,
+        6
+      ],
+      "seconds": 83.86666666666666,
+      "firstCapture": 8.833333333333334,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 880,
+          "kills": 8,
+          "items": 3,
+          "inside": 1517
+        },
+        {
+          "damage": 766,
+          "kills": 5,
+          "items": 0,
+          "inside": 897
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12009,
+      "swap": true,
+      "opponent": "锈钉",
+      "winner": 0,
+      "score": [
+        26,
+        8
+      ],
+      "seconds": 90,
+      "firstCapture": 9.1,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 880,
+          "kills": 8,
+          "items": 4,
+          "inside": 1762
+        },
+        {
+          "damage": 789,
+          "kills": 4,
+          "items": 1,
+          "inside": 1137
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12010,
+      "swap": false,
+      "opponent": "锈钉",
+      "winner": 0,
+      "score": [
+        30,
+        7
+      ],
+      "seconds": 83.4,
+      "firstCapture": 8,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 880,
+          "kills": 8,
+          "items": 4,
+          "inside": 1773
+        },
+        {
+          "damage": 667,
+          "kills": 3,
+          "items": 0,
+          "inside": 975
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12010,
+      "swap": true,
+      "opponent": "锈钉",
+      "winner": 0,
+      "score": [
+        30,
+        6
+      ],
+      "seconds": 84.06666666666666,
+      "firstCapture": 8,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 880,
+          "kills": 8,
+          "items": 2,
+          "inside": 1840
+        },
+        {
+          "damage": 563,
+          "kills": 3,
+          "items": 0,
+          "inside": 966
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12011,
+      "swap": false,
+      "opponent": "锈钉",
+      "winner": 0,
+      "score": [
+        30,
+        6
+      ],
+      "seconds": 85.06666666666666,
+      "firstCapture": 8.366666666666667,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 880,
+          "kills": 8,
+          "items": 3,
+          "inside": 1656
+        },
+        {
+          "damage": 708,
+          "kills": 4,
+          "items": 0,
+          "inside": 989
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12011,
+      "swap": true,
+      "opponent": "锈钉",
+      "winner": 0,
+      "score": [
+        23,
+        9
+      ],
+      "seconds": 90,
+      "firstCapture": 8.433333333333334,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 880,
+          "kills": 8,
+          "items": 4,
+          "inside": 1769
+        },
+        {
+          "damage": 789,
+          "kills": 4,
+          "items": 0,
+          "inside": 1199
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12012,
+      "swap": false,
+      "opponent": "锈钉",
+      "winner": 0,
+      "score": [
+        24,
+        8
+      ],
+      "seconds": 90,
+      "firstCapture": 9,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 880,
+          "kills": 8,
+          "items": 3,
+          "inside": 1788
+        },
+        {
+          "damage": 702,
+          "kills": 4,
+          "items": 0,
+          "inside": 1109
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12012,
+      "swap": true,
+      "opponent": "锈钉",
+      "winner": 0,
+      "score": [
+        24,
+        8
+      ],
+      "seconds": 90,
+      "firstCapture": 8.9,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 880,
+          "kills": 8,
+          "items": 3,
+          "inside": 1793
+        },
+        {
+          "damage": 731,
+          "kills": 4,
+          "items": 0,
+          "inside": 1136
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12013,
+      "swap": false,
+      "opponent": "锈钉",
+      "winner": 0,
+      "score": [
+        28,
+        7
+      ],
+      "seconds": 90,
+      "firstCapture": 8,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 880,
+          "kills": 8,
+          "items": 3,
+          "inside": 1777
+        },
+        {
+          "damage": 731,
+          "kills": 4,
+          "items": 0,
+          "inside": 1080
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12013,
+      "swap": true,
+      "opponent": "锈钉",
+      "winner": 0,
+      "score": [
+        24,
+        8
+      ],
+      "seconds": 90,
+      "firstCapture": 8,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 880,
+          "kills": 8,
+          "items": 3,
+          "inside": 1795
+        },
+        {
+          "damage": 731,
+          "kills": 4,
+          "items": 0,
+          "inside": 1208
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12014,
+      "swap": false,
+      "opponent": "锈钉",
+      "winner": 0,
+      "score": [
+        26,
+        8
+      ],
+      "seconds": 90,
+      "firstCapture": 7.433333333333334,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 880,
+          "kills": 8,
+          "items": 4,
+          "inside": 1780
+        },
+        {
+          "damage": 754,
+          "kills": 4,
+          "items": 0,
+          "inside": 1088
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12014,
+      "swap": true,
+      "opponent": "锈钉",
+      "winner": 0,
+      "score": [
+        26,
+        8
+      ],
+      "seconds": 90,
+      "firstCapture": 7.633333333333334,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 880,
+          "kills": 8,
+          "items": 4,
+          "inside": 1772
+        },
+        {
+          "damage": 789,
+          "kills": 4,
+          "items": 0,
+          "inside": 1145
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12015,
+      "swap": false,
+      "opponent": "锈钉",
+      "winner": 0,
+      "score": [
+        30,
+        4
+      ],
+      "seconds": 71.36666666666666,
+      "firstCapture": 6.766666666666667,
+      "changes": 4,
+      "stats": [
+        {
+          "damage": 770,
+          "kills": 7,
+          "items": 4,
+          "inside": 1417
+        },
+        {
+          "damage": 638,
+          "kills": 3,
+          "items": 0,
+          "inside": 747
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12015,
+      "swap": true,
+      "opponent": "锈钉",
+      "winner": 0,
+      "score": [
+        30,
+        4
+      ],
+      "seconds": 71.9,
+      "firstCapture": 6.766666666666667,
+      "changes": 4,
+      "stats": [
+        {
+          "damage": 770,
+          "kills": 7,
+          "items": 3,
+          "inside": 1463
+        },
+        {
+          "damage": 586,
+          "kills": 3,
+          "items": 0,
+          "inside": 810
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12016,
+      "swap": false,
+      "opponent": "锈钉",
+      "winner": 0,
+      "score": [
+        30,
+        4
+      ],
+      "seconds": 74.76666666666667,
+      "firstCapture": 8.166666666666666,
+      "changes": 4,
+      "stats": [
+        {
+          "damage": 770,
+          "kills": 7,
+          "items": 4,
+          "inside": 1333
+        },
+        {
+          "damage": 760,
+          "kills": 4,
+          "items": 0,
+          "inside": 890
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12016,
+      "swap": true,
+      "opponent": "锈钉",
+      "winner": 0,
+      "score": [
+        17,
+        11
+      ],
+      "seconds": 90,
+      "firstCapture": 8.466666666666667,
+      "changes": 9,
+      "stats": [
+        {
+          "damage": 822,
+          "kills": 7,
+          "items": 3,
+          "inside": 1587
+        },
+        {
+          "damage": 795,
+          "kills": 5,
+          "items": 1,
+          "inside": 1304
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12001,
+      "swap": false,
+      "opponent": "赤狐",
+      "winner": 0,
+      "score": [
+        23,
+        8
+      ],
+      "seconds": 90,
+      "firstCapture": 9.066666666666666,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 958,
+          "kills": 7,
+          "items": 2,
+          "inside": 1790
+        },
+        {
+          "damage": 650,
+          "kills": 4,
+          "items": 2,
+          "inside": 1194
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12001,
+      "swap": true,
+      "opponent": "赤狐",
+      "winner": 0,
+      "score": [
+        14,
+        13
+      ],
+      "seconds": 90,
+      "firstCapture": 10,
+      "changes": 9,
+      "stats": [
+        {
+          "damage": 865,
+          "kills": 6,
+          "items": 3,
+          "inside": 1585
+        },
+        {
+          "damage": 795,
+          "kills": 5,
+          "items": 2,
+          "inside": 1376
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12002,
+      "swap": false,
+      "opponent": "赤狐",
+      "winner": 1,
+      "score": [
+        13,
+        14
+      ],
+      "seconds": 90,
+      "firstCapture": 9.666666666666666,
+      "changes": 9,
+      "stats": [
+        {
+          "damage": 923,
+          "kills": 6,
+          "items": 3,
+          "inside": 1586
+        },
+        {
+          "damage": 824,
+          "kills": 5,
+          "items": 2,
+          "inside": 1364
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12002,
+      "swap": true,
+      "opponent": "赤狐",
+      "winner": 1,
+      "score": [
+        14,
+        16
+      ],
+      "seconds": 90,
+      "firstCapture": 9.666666666666666,
+      "changes": 7,
+      "stats": [
+        {
+          "damage": 917,
+          "kills": 6,
+          "items": 2,
+          "inside": 1490
+        },
+        {
+          "damage": 836,
+          "kills": 6,
+          "items": 3,
+          "inside": 1334
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12003,
+      "swap": false,
+      "opponent": "赤狐",
+      "winner": 0,
+      "score": [
+        16,
+        12
+      ],
+      "seconds": 90,
+      "firstCapture": 9.433333333333334,
+      "changes": 9,
+      "stats": [
+        {
+          "damage": 917,
+          "kills": 6,
+          "items": 1,
+          "inside": 1623
+        },
+        {
+          "damage": 749,
+          "kills": 5,
+          "items": 3,
+          "inside": 1374
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12003,
+      "swap": true,
+      "opponent": "赤狐",
+      "winner": 0,
+      "score": [
+        17,
+        15
+      ],
+      "seconds": 90,
+      "firstCapture": 9.933333333333334,
+      "changes": 7,
+      "stats": [
+        {
+          "damage": 1050,
+          "kills": 6,
+          "items": 1,
+          "inside": 1552
+        },
+        {
+          "damage": 784,
+          "kills": 6,
+          "items": 6,
+          "inside": 1270
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12004,
+      "swap": false,
+      "opponent": "赤狐",
+      "winner": 0,
+      "score": [
+        15,
+        9
+      ],
+      "seconds": 90,
+      "firstCapture": 19.566666666666666,
+      "changes": 7,
+      "stats": [
+        {
+          "damage": 1004,
+          "kills": 6,
+          "items": 3,
+          "inside": 1588
+        },
+        {
+          "damage": 888,
+          "kills": 6,
+          "items": 3,
+          "inside": 1347
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12004,
+      "swap": true,
+      "opponent": "赤狐",
+      "winner": 0,
+      "score": [
+        21,
+        11
+      ],
+      "seconds": 90,
+      "firstCapture": 8.633333333333333,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 923,
+          "kills": 6,
+          "items": 3,
+          "inside": 1596
+        },
+        {
+          "damage": 795,
+          "kills": 5,
+          "items": 2,
+          "inside": 1320
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12005,
+      "swap": false,
+      "opponent": "赤狐",
+      "winner": 0,
+      "score": [
+        19,
+        8
+      ],
+      "seconds": 90,
+      "firstCapture": 8.366666666666667,
+      "changes": 9,
+      "stats": [
+        {
+          "damage": 952,
+          "kills": 6,
+          "items": 3,
+          "inside": 1611
+        },
+        {
+          "damage": 824,
+          "kills": 5,
+          "items": 2,
+          "inside": 1366
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12005,
+      "swap": true,
+      "opponent": "赤狐",
+      "winner": 0,
+      "score": [
+        22,
+        9
+      ],
+      "seconds": 90,
+      "firstCapture": 8.533333333333333,
+      "changes": 7,
+      "stats": [
+        {
+          "damage": 1010,
+          "kills": 7,
+          "items": 2,
+          "inside": 1563
+        },
+        {
+          "damage": 836,
+          "kills": 6,
+          "items": 3,
+          "inside": 1271
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12006,
+      "swap": false,
+      "opponent": "赤狐",
+      "winner": 0,
+      "score": [
+        16,
+        12
+      ],
+      "seconds": 90,
+      "firstCapture": 9.466666666666667,
+      "changes": 9,
+      "stats": [
+        {
+          "damage": 946,
+          "kills": 6,
+          "items": 2,
+          "inside": 1604
+        },
+        {
+          "damage": 836,
+          "kills": 6,
+          "items": 4,
+          "inside": 1288
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12006,
+      "swap": true,
+      "opponent": "赤狐",
+      "winner": 0,
+      "score": [
+        15,
+        12
+      ],
+      "seconds": 90,
+      "firstCapture": 9.5,
+      "changes": 9,
+      "stats": [
+        {
+          "damage": 836,
+          "kills": 6,
+          "items": 2,
+          "inside": 1616
+        },
+        {
+          "damage": 801,
+          "kills": 5,
+          "items": 2,
+          "inside": 1361
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12007,
+      "swap": false,
+      "opponent": "赤狐",
+      "winner": 0,
+      "score": [
+        19,
+        10
+      ],
+      "seconds": 90,
+      "firstCapture": 8.4,
+      "changes": 9,
+      "stats": [
+        {
+          "damage": 906,
+          "kills": 7,
+          "items": 2,
+          "inside": 1609
+        },
+        {
+          "damage": 743,
+          "kills": 5,
+          "items": 1,
+          "inside": 1295
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12007,
+      "swap": true,
+      "opponent": "赤狐",
+      "winner": 0,
+      "score": [
+        15,
+        12
+      ],
+      "seconds": 90,
+      "firstCapture": 8.433333333333334,
+      "changes": 9,
+      "stats": [
+        {
+          "damage": 969,
+          "kills": 6,
+          "items": 1,
+          "inside": 1625
+        },
+        {
+          "damage": 778,
+          "kills": 5,
+          "items": 4,
+          "inside": 1310
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12008,
+      "swap": false,
+      "opponent": "赤狐",
+      "winner": 0,
+      "score": [
+        20,
+        9
+      ],
+      "seconds": 90,
+      "firstCapture": 8.266666666666667,
+      "changes": 9,
+      "stats": [
+        {
+          "damage": 894,
+          "kills": 6,
+          "items": 2,
+          "inside": 1610
+        },
+        {
+          "damage": 801,
+          "kills": 5,
+          "items": 2,
+          "inside": 1281
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12008,
+      "swap": true,
+      "opponent": "赤狐",
+      "winner": 0,
+      "score": [
+        17,
+        16
+      ],
+      "seconds": 90,
+      "firstCapture": 8.733333333333333,
+      "changes": 7,
+      "stats": [
+        {
+          "damage": 992,
+          "kills": 6,
+          "items": 0,
+          "inside": 1634
+        },
+        {
+          "damage": 668,
+          "kills": 5,
+          "items": 5,
+          "inside": 1351
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12009,
+      "swap": false,
+      "opponent": "赤狐",
+      "winner": 0,
+      "score": [
+        12,
+        12
+      ],
+      "seconds": 90,
+      "firstCapture": 9.8,
+      "changes": 9,
+      "stats": [
+        {
+          "damage": 998,
+          "kills": 6,
+          "items": 1,
+          "inside": 1624
+        },
+        {
+          "damage": 778,
+          "kills": 5,
+          "items": 4,
+          "inside": 1341
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12009,
+      "swap": true,
+      "opponent": "赤狐",
+      "winner": 0,
+      "score": [
+        18,
+        7
+      ],
+      "seconds": 90,
+      "firstCapture": 9.966666666666667,
+      "changes": 9,
+      "stats": [
+        {
+          "damage": 946,
+          "kills": 6,
+          "items": 2,
+          "inside": 1678
+        },
+        {
+          "damage": 714,
+          "kills": 5,
+          "items": 3,
+          "inside": 1322
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12010,
+      "swap": false,
+      "opponent": "赤狐",
+      "winner": 0,
+      "score": [
+        15,
+        10
+      ],
+      "seconds": 90,
+      "firstCapture": 19.5,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 917,
+          "kills": 6,
+          "items": 3,
+          "inside": 1455
+        },
+        {
+          "damage": 888,
+          "kills": 6,
+          "items": 3,
+          "inside": 1326
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12010,
+      "swap": true,
+      "opponent": "赤狐",
+      "winner": 0,
+      "score": [
+        12,
+        7
+      ],
+      "seconds": 90,
+      "firstCapture": 42.06666666666667,
+      "changes": 5,
+      "stats": [
+        {
+          "damage": 987,
+          "kills": 7,
+          "items": 3,
+          "inside": 1416
+        },
+        {
+          "damage": 917,
+          "kills": 6,
+          "items": 2,
+          "inside": 1181
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12011,
+      "swap": false,
+      "opponent": "赤狐",
+      "winner": 0,
+      "score": [
+        19,
+        10
+      ],
+      "seconds": 90,
+      "firstCapture": 9.5,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 975,
+          "kills": 6,
+          "items": 2,
+          "inside": 1671
+        },
+        {
+          "damage": 714,
+          "kills": 5,
+          "items": 3,
+          "inside": 1378
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12011,
+      "swap": true,
+      "opponent": "赤狐",
+      "winner": 0,
+      "score": [
+        28,
+        7
+      ],
+      "seconds": 90,
+      "firstCapture": 9.833333333333334,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 941,
+          "kills": 7,
+          "items": 5,
+          "inside": 1525
+        },
+        {
+          "damage": 992,
+          "kills": 6,
+          "items": 0,
+          "inside": 1190
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12012,
+      "swap": false,
+      "opponent": "赤狐",
+      "winner": 0,
+      "score": [
+        26,
+        11
+      ],
+      "seconds": 90,
+      "firstCapture": 9.466666666666667,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 906,
+          "kills": 7,
+          "items": 3,
+          "inside": 1612
+        },
+        {
+          "damage": 824,
+          "kills": 5,
+          "items": 2,
+          "inside": 1295
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12012,
+      "swap": true,
+      "opponent": "赤狐",
+      "winner": 0,
+      "score": [
+        26,
+        11
+      ],
+      "seconds": 90,
+      "firstCapture": 9.4,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 952,
+          "kills": 6,
+          "items": 3,
+          "inside": 1599
+        },
+        {
+          "damage": 824,
+          "kills": 5,
+          "items": 2,
+          "inside": 1370
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12013,
+      "swap": false,
+      "opponent": "赤狐",
+      "winner": 0,
+      "score": [
+        13,
+        3
+      ],
+      "seconds": 90,
+      "firstCapture": 43.333333333333336,
+      "changes": 4,
+      "stats": [
+        {
+          "damage": 1074,
+          "kills": 7,
+          "items": 3,
+          "inside": 1608
+        },
+        {
+          "damage": 830,
+          "kills": 5,
+          "items": 2,
+          "inside": 1223
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12013,
+      "swap": true,
+      "opponent": "赤狐",
+      "winner": 0,
+      "score": [
+        14,
+        5
+      ],
+      "seconds": 90,
+      "firstCapture": 32.4,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 1062,
+          "kills": 7,
+          "items": 2,
+          "inside": 1620
+        },
+        {
+          "damage": 801,
+          "kills": 5,
+          "items": 4,
+          "inside": 1196
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12014,
+      "swap": false,
+      "opponent": "赤狐",
+      "winner": 0,
+      "score": [
+        14,
+        9
+      ],
+      "seconds": 90,
+      "firstCapture": 8.4,
+      "changes": 10,
+      "stats": [
+        {
+          "damage": 998,
+          "kills": 6,
+          "items": 1,
+          "inside": 1620
+        },
+        {
+          "damage": 749,
+          "kills": 5,
+          "items": 4,
+          "inside": 1288
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12014,
+      "swap": true,
+      "opponent": "赤狐",
+      "winner": 0,
+      "score": [
+        14,
+        11
+      ],
+      "seconds": 90,
+      "firstCapture": 8.633333333333333,
+      "changes": 9,
+      "stats": [
+        {
+          "damage": 992,
+          "kills": 6,
+          "items": 0,
+          "inside": 1650
+        },
+        {
+          "damage": 668,
+          "kills": 5,
+          "items": 5,
+          "inside": 1367
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12015,
+      "swap": false,
+      "opponent": "赤狐",
+      "winner": 0,
+      "score": [
+        29,
+        6
+      ],
+      "seconds": 90,
+      "firstCapture": 8.866666666666667,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 1114,
+          "kills": 7,
+          "items": 1,
+          "inside": 1624
+        },
+        {
+          "damage": 726,
+          "kills": 5,
+          "items": 5,
+          "inside": 1200
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12015,
+      "swap": true,
+      "opponent": "赤狐",
+      "winner": 0,
+      "score": [
+        15,
+        10
+      ],
+      "seconds": 90,
+      "firstCapture": 8.566666666666666,
+      "changes": 10,
+      "stats": [
+        {
+          "damage": 969,
+          "kills": 6,
+          "items": 0,
+          "inside": 1649
+        },
+        {
+          "damage": 697,
+          "kills": 5,
+          "items": 4,
+          "inside": 1320
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12016,
+      "swap": false,
+      "opponent": "赤狐",
+      "winner": 0,
+      "score": [
+        16,
+        10
+      ],
+      "seconds": 90,
+      "firstCapture": 8.233333333333333,
+      "changes": 9,
+      "stats": [
+        {
+          "damage": 871,
+          "kills": 6,
+          "items": 4,
+          "inside": 1617
+        },
+        {
+          "damage": 818,
+          "kills": 5,
+          "items": 1,
+          "inside": 1378
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12016,
+      "swap": true,
+      "opponent": "赤狐",
+      "winner": 0,
+      "score": [
+        18,
+        11
+      ],
+      "seconds": 90,
+      "firstCapture": 8.866666666666667,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 865,
+          "kills": 6,
+          "items": 3,
+          "inside": 1616
+        },
+        {
+          "damage": 766,
+          "kills": 5,
+          "items": 2,
+          "inside": 1363
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12001,
+      "swap": false,
+      "opponent": "重锤",
+      "winner": 1,
+      "score": [
+        9,
+        19
+      ],
+      "seconds": 90,
+      "firstCapture": 12.1,
+      "changes": 7,
+      "stats": [
+        {
+          "damage": 812,
+          "kills": 4,
+          "items": 4,
+          "inside": 1586
+        },
+        {
+          "damage": 888,
+          "kills": 5,
+          "items": 1,
+          "inside": 1760
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12001,
+      "swap": true,
+      "opponent": "重锤",
+      "winner": 1,
+      "score": [
+        9,
+        17
+      ],
+      "seconds": 90,
+      "firstCapture": 12.2,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 825,
+          "kills": 3,
+          "items": 3,
+          "inside": 1620
+        },
+        {
+          "damage": 871,
+          "kills": 5,
+          "items": 2,
+          "inside": 1887
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12002,
+      "swap": false,
+      "opponent": "重锤",
+      "winner": 1,
+      "score": [
+        10,
+        18
+      ],
+      "seconds": 90,
+      "firstCapture": 12.433333333333334,
+      "changes": 7,
+      "stats": [
+        {
+          "damage": 870,
+          "kills": 4,
+          "items": 4,
+          "inside": 1606
+        },
+        {
+          "damage": 888,
+          "kills": 5,
+          "items": 1,
+          "inside": 1736
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12002,
+      "swap": true,
+      "opponent": "重锤",
+      "winner": 1,
+      "score": [
+        8,
+        18
+      ],
+      "seconds": 90,
+      "firstCapture": 12.3,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 1002,
+          "kills": 5,
+          "items": 3,
+          "inside": 1611
+        },
+        {
+          "damage": 871,
+          "kills": 5,
+          "items": 1,
+          "inside": 1699
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12003,
+      "swap": false,
+      "opponent": "重锤",
+      "winner": 0,
+      "score": [
+        12,
+        9
+      ],
+      "seconds": 90,
+      "firstCapture": 14.233333333333333,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 950,
+          "kills": 5,
+          "items": 5,
+          "inside": 1786
+        },
+        {
+          "damage": 801,
+          "kills": 4,
+          "items": 0,
+          "inside": 1581
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12003,
+      "swap": true,
+      "opponent": "重锤",
+      "winner": 0,
+      "score": [
+        12,
+        12
+      ],
+      "seconds": 90,
+      "firstCapture": 14.266666666666667,
+      "changes": 7,
+      "stats": [
+        {
+          "damage": 876,
+          "kills": 4,
+          "items": 5,
+          "inside": 1691
+        },
+        {
+          "damage": 870,
+          "kills": 5,
+          "items": 0,
+          "inside": 1731
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12004,
+      "swap": false,
+      "opponent": "重锤",
+      "winner": 0,
+      "score": [
+        17,
+        16
+      ],
+      "seconds": 90,
+      "firstCapture": 11.6,
+      "changes": 5,
+      "stats": [
+        {
+          "damage": 905,
+          "kills": 4,
+          "items": 5,
+          "inside": 1630
+        },
+        {
+          "damage": 870,
+          "kills": 5,
+          "items": 0,
+          "inside": 1745
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12004,
+      "swap": true,
+      "opponent": "重锤",
+      "winner": 1,
+      "score": [
+        13,
+        15
+      ],
+      "seconds": 90,
+      "firstCapture": 11.8,
+      "changes": 7,
+      "stats": [
+        {
+          "damage": 950,
+          "kills": 5,
+          "items": 5,
+          "inside": 1583
+        },
+        {
+          "damage": 905,
+          "kills": 5,
+          "items": 0,
+          "inside": 1734
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12005,
+      "swap": false,
+      "opponent": "重锤",
+      "winner": 0,
+      "score": [
+        12,
+        8
+      ],
+      "seconds": 90,
+      "firstCapture": 11.7,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 950,
+          "kills": 5,
+          "items": 5,
+          "inside": 1767
+        },
+        {
+          "damage": 836,
+          "kills": 4,
+          "items": 0,
+          "inside": 1618
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12005,
+      "swap": true,
+      "opponent": "重锤",
+      "winner": 1,
+      "score": [
+        7,
+        19
+      ],
+      "seconds": 90,
+      "firstCapture": 10.333333333333334,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 934,
+          "kills": 4,
+          "items": 4,
+          "inside": 1570
+        },
+        {
+          "damage": 888,
+          "kills": 5,
+          "items": 0,
+          "inside": 1728
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12006,
+      "swap": false,
+      "opponent": "重锤",
+      "winner": 1,
+      "score": [
+        10,
+        13
+      ],
+      "seconds": 90,
+      "firstCapture": 24.833333333333332,
+      "changes": 5,
+      "stats": [
+        {
+          "damage": 986,
+          "kills": 4,
+          "items": 4,
+          "inside": 1589
+        },
+        {
+          "damage": 923,
+          "kills": 5,
+          "items": 2,
+          "inside": 1719
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12006,
+      "swap": true,
+      "opponent": "重锤",
+      "winner": 1,
+      "score": [
+        8,
+        22
+      ],
+      "seconds": 90,
+      "firstCapture": 12.066666666666666,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 796,
+          "kills": 3,
+          "items": 4,
+          "inside": 1478
+        },
+        {
+          "damage": 940,
+          "kills": 6,
+          "items": 2,
+          "inside": 1912
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12007,
+      "swap": false,
+      "opponent": "重锤",
+      "winner": 1,
+      "score": [
+        11,
+        12
+      ],
+      "seconds": 90,
+      "firstCapture": 11.7,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 876,
+          "kills": 4,
+          "items": 4,
+          "inside": 1648
+        },
+        {
+          "damage": 818,
+          "kills": 5,
+          "items": 0,
+          "inside": 1754
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12007,
+      "swap": true,
+      "opponent": "重锤",
+      "winner": 0,
+      "score": [
+        16,
+        11
+      ],
+      "seconds": 90,
+      "firstCapture": 11.833333333333334,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 950,
+          "kills": 5,
+          "items": 5,
+          "inside": 1762
+        },
+        {
+          "damage": 801,
+          "kills": 4,
+          "items": 0,
+          "inside": 1683
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12008,
+      "swap": false,
+      "opponent": "重锤",
+      "winner": 0,
+      "score": [
+        18,
+        10
+      ],
+      "seconds": 90,
+      "firstCapture": 24.033333333333335,
+      "changes": 4,
+      "stats": [
+        {
+          "damage": 979,
+          "kills": 5,
+          "items": 5,
+          "inside": 1723
+        },
+        {
+          "damage": 870,
+          "kills": 5,
+          "items": 0,
+          "inside": 1552
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12008,
+      "swap": true,
+      "opponent": "重锤",
+      "winner": 0,
+      "score": [
+        21,
+        10
+      ],
+      "seconds": 90,
+      "firstCapture": 24.166666666666668,
+      "changes": 3,
+      "stats": [
+        {
+          "damage": 1066,
+          "kills": 5,
+          "items": 5,
+          "inside": 1572
+        },
+        {
+          "damage": 905,
+          "kills": 5,
+          "items": 0,
+          "inside": 1533
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12009,
+      "swap": false,
+      "opponent": "重锤",
+      "winner": 0,
+      "score": [
+        17,
+        13
+      ],
+      "seconds": 90,
+      "firstCapture": 12.1,
+      "changes": 5,
+      "stats": [
+        {
+          "damage": 950,
+          "kills": 5,
+          "items": 5,
+          "inside": 1779
+        },
+        {
+          "damage": 836,
+          "kills": 4,
+          "items": 0,
+          "inside": 1711
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12009,
+      "swap": true,
+      "opponent": "重锤",
+      "winner": 0,
+      "score": [
+        17,
+        15
+      ],
+      "seconds": 90,
+      "firstCapture": 12.166666666666666,
+      "changes": 5,
+      "stats": [
+        {
+          "damage": 905,
+          "kills": 4,
+          "items": 5,
+          "inside": 1724
+        },
+        {
+          "damage": 870,
+          "kills": 5,
+          "items": 0,
+          "inside": 1744
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12010,
+      "swap": false,
+      "opponent": "重锤",
+      "winner": 1,
+      "score": [
+        9,
+        18
+      ],
+      "seconds": 90,
+      "firstCapture": 11.7,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 812,
+          "kills": 4,
+          "items": 4,
+          "inside": 1601
+        },
+        {
+          "damage": 888,
+          "kills": 5,
+          "items": 1,
+          "inside": 1797
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12010,
+      "swap": true,
+      "opponent": "重锤",
+      "winner": 1,
+      "score": [
+        10,
+        19
+      ],
+      "seconds": 90,
+      "firstCapture": 11.933333333333334,
+      "changes": 5,
+      "stats": [
+        {
+          "damage": 905,
+          "kills": 4,
+          "items": 4,
+          "inside": 1541
+        },
+        {
+          "damage": 940,
+          "kills": 6,
+          "items": 0,
+          "inside": 1748
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12011,
+      "swap": false,
+      "opponent": "重锤",
+      "winner": 0,
+      "score": [
+        20,
+        14
+      ],
+      "seconds": 90,
+      "firstCapture": 12.666666666666666,
+      "changes": 4,
+      "stats": [
+        {
+          "damage": 818,
+          "kills": 4,
+          "items": 5,
+          "inside": 1597
+        },
+        {
+          "damage": 905,
+          "kills": 5,
+          "items": 0,
+          "inside": 1751
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12011,
+      "swap": true,
+      "opponent": "重锤",
+      "winner": 0,
+      "score": [
+        16,
+        11
+      ],
+      "seconds": 90,
+      "firstCapture": 12.633333333333333,
+      "changes": 7,
+      "stats": [
+        {
+          "damage": 950,
+          "kills": 5,
+          "items": 5,
+          "inside": 1781
+        },
+        {
+          "damage": 836,
+          "kills": 4,
+          "items": 0,
+          "inside": 1568
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12012,
+      "swap": false,
+      "opponent": "重锤",
+      "winner": 1,
+      "score": [
+        10,
+        11
+      ],
+      "seconds": 90,
+      "firstCapture": 28.033333333333335,
+      "changes": 5,
+      "stats": [
+        {
+          "damage": 899,
+          "kills": 4,
+          "items": 4,
+          "inside": 1617
+        },
+        {
+          "damage": 853,
+          "kills": 5,
+          "items": 1,
+          "inside": 1735
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12012,
+      "swap": true,
+      "opponent": "重锤",
+      "winner": 1,
+      "score": [
+        11,
+        20
+      ],
+      "seconds": 90,
+      "firstCapture": 13.233333333333333,
+      "changes": 5,
+      "stats": [
+        {
+          "damage": 877,
+          "kills": 3,
+          "items": 2,
+          "inside": 1604
+        },
+        {
+          "damage": 836,
+          "kills": 6,
+          "items": 3,
+          "inside": 1908
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12013,
+      "swap": false,
+      "opponent": "重锤",
+      "winner": 0,
+      "score": [
+        14,
+        10
+      ],
+      "seconds": 90,
+      "firstCapture": 13.833333333333334,
+      "changes": 7,
+      "stats": [
+        {
+          "damage": 950,
+          "kills": 5,
+          "items": 4,
+          "inside": 1781
+        },
+        {
+          "damage": 766,
+          "kills": 4,
+          "items": 0,
+          "inside": 1615
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12013,
+      "swap": true,
+      "opponent": "重锤",
+      "winner": 0,
+      "score": [
+        15,
+        11
+      ],
+      "seconds": 90,
+      "firstCapture": 13.866666666666667,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 905,
+          "kills": 4,
+          "items": 4,
+          "inside": 1783
+        },
+        {
+          "damage": 766,
+          "kills": 4,
+          "items": 0,
+          "inside": 1759
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12014,
+      "swap": false,
+      "opponent": "重锤",
+      "winner": 1,
+      "score": [
+        15,
+        18
+      ],
+      "seconds": 90,
+      "firstCapture": 11.633333333333333,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 847,
+          "kills": 4,
+          "items": 4,
+          "inside": 1574
+        },
+        {
+          "damage": 853,
+          "kills": 5,
+          "items": 0,
+          "inside": 1722
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12014,
+      "swap": true,
+      "opponent": "重锤",
+      "winner": 1,
+      "score": [
+        10,
+        15
+      ],
+      "seconds": 90,
+      "firstCapture": 11.866666666666667,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 934,
+          "kills": 4,
+          "items": 4,
+          "inside": 1566
+        },
+        {
+          "damage": 888,
+          "kills": 5,
+          "items": 0,
+          "inside": 1726
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12015,
+      "swap": false,
+      "opponent": "重锤",
+      "winner": 0,
+      "score": [
+        17,
+        10
+      ],
+      "seconds": 90,
+      "firstCapture": 26.366666666666667,
+      "changes": 4,
+      "stats": [
+        {
+          "damage": 979,
+          "kills": 5,
+          "items": 5,
+          "inside": 1741
+        },
+        {
+          "damage": 870,
+          "kills": 5,
+          "items": 0,
+          "inside": 1544
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12015,
+      "swap": true,
+      "opponent": "重锤",
+      "winner": 1,
+      "score": [
+        9,
+        11
+      ],
+      "seconds": 90,
+      "firstCapture": 27.3,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 950,
+          "kills": 5,
+          "items": 5,
+          "inside": 1574
+        },
+        {
+          "damage": 905,
+          "kills": 5,
+          "items": 0,
+          "inside": 1726
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12016,
+      "swap": false,
+      "opponent": "重锤",
+      "winner": 1,
+      "score": [
+        9,
+        21
+      ],
+      "seconds": 90,
+      "firstCapture": 10.7,
+      "changes": 5,
+      "stats": [
+        {
+          "damage": 934,
+          "kills": 4,
+          "items": 4,
+          "inside": 1566
+        },
+        {
+          "damage": 888,
+          "kills": 5,
+          "items": 0,
+          "inside": 1748
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12016,
+      "swap": true,
+      "opponent": "重锤",
+      "winner": 0,
+      "score": [
+        13,
+        12
+      ],
+      "seconds": 90,
+      "firstCapture": 10.8,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 957,
+          "kills": 4,
+          "items": 4,
+          "inside": 1719
+        },
+        {
+          "damage": 818,
+          "kills": 5,
+          "items": 1,
+          "inside": 1718
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12001,
+      "swap": false,
+      "opponent": "飞隼",
+      "winner": 1,
+      "score": [
+        11,
+        15
+      ],
+      "seconds": 90,
+      "firstCapture": 8.7,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 837,
+          "kills": 6,
+          "items": 2,
+          "inside": 1467
+        },
+        {
+          "damage": 836,
+          "kills": 6,
+          "items": 4,
+          "inside": 1468
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12001,
+      "swap": true,
+      "opponent": "飞隼",
+      "winner": 0,
+      "score": [
+        14,
+        10
+      ],
+      "seconds": 90,
+      "firstCapture": 9.566666666666666,
+      "changes": 9,
+      "stats": [
+        {
+          "damage": 808,
+          "kills": 6,
+          "items": 1,
+          "inside": 1622
+        },
+        {
+          "damage": 685,
+          "kills": 5,
+          "items": 4,
+          "inside": 1480
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12002,
+      "swap": false,
+      "opponent": "飞隼",
+      "winner": 0,
+      "score": [
+        13,
+        10
+      ],
+      "seconds": 90,
+      "firstCapture": 8.566666666666666,
+      "changes": 10,
+      "stats": [
+        {
+          "damage": 843,
+          "kills": 6,
+          "items": 2,
+          "inside": 1577
+        },
+        {
+          "damage": 823,
+          "kills": 5,
+          "items": 3,
+          "inside": 1474
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12002,
+      "swap": true,
+      "opponent": "飞隼",
+      "winner": 1,
+      "score": [
+        9,
+        15
+      ],
+      "seconds": 90,
+      "firstCapture": 8.833333333333334,
+      "changes": 10,
+      "stats": [
+        {
+          "damage": 824,
+          "kills": 5,
+          "items": 1,
+          "inside": 1383
+        },
+        {
+          "damage": 899,
+          "kills": 6,
+          "items": 5,
+          "inside": 1638
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12003,
+      "swap": false,
+      "opponent": "飞隼",
+      "winner": 0,
+      "score": [
+        19,
+        12
+      ],
+      "seconds": 90,
+      "firstCapture": 10.366666666666667,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 804,
+          "kills": 7,
+          "items": 2,
+          "inside": 1577
+        },
+        {
+          "damage": 783,
+          "kills": 5,
+          "items": 2,
+          "inside": 1470
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12003,
+      "swap": true,
+      "opponent": "飞隼",
+      "winner": 0,
+      "score": [
+        20,
+        10
+      ],
+      "seconds": 90,
+      "firstCapture": 9.5,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 814,
+          "kills": 6,
+          "items": 2,
+          "inside": 1447
+        },
+        {
+          "damage": 836,
+          "kills": 6,
+          "items": 3,
+          "inside": 1472
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12004,
+      "swap": false,
+      "opponent": "飞隼",
+      "winner": 1,
+      "score": [
+        17,
+        22
+      ],
+      "seconds": 90,
+      "firstCapture": 8.1,
+      "changes": 5,
+      "stats": [
+        {
+          "damage": 743,
+          "kills": 5,
+          "items": 1,
+          "inside": 1288
+        },
+        {
+          "damage": 906,
+          "kills": 7,
+          "items": 4,
+          "inside": 1650
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12004,
+      "swap": true,
+      "opponent": "飞隼",
+      "winner": 0,
+      "score": [
+        16,
+        13
+      ],
+      "seconds": 90,
+      "firstCapture": 8.4,
+      "changes": 9,
+      "stats": [
+        {
+          "damage": 814,
+          "kills": 6,
+          "items": 1,
+          "inside": 1587
+        },
+        {
+          "damage": 777,
+          "kills": 5,
+          "items": 3,
+          "inside": 1494
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12005,
+      "swap": false,
+      "opponent": "飞隼",
+      "winner": 1,
+      "score": [
+        8,
+        20
+      ],
+      "seconds": 90,
+      "firstCapture": 8.566666666666666,
+      "changes": 9,
+      "stats": [
+        {
+          "damage": 685,
+          "kills": 5,
+          "items": 1,
+          "inside": 1377
+        },
+        {
+          "damage": 830,
+          "kills": 6,
+          "items": 3,
+          "inside": 1663
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12005,
+      "swap": true,
+      "opponent": "飞隼",
+      "winner": 1,
+      "score": [
+        9,
+        18
+      ],
+      "seconds": 90,
+      "firstCapture": 8.7,
+      "changes": 9,
+      "stats": [
+        {
+          "damage": 708,
+          "kills": 5,
+          "items": 1,
+          "inside": 1421
+        },
+        {
+          "damage": 853,
+          "kills": 6,
+          "items": 4,
+          "inside": 1659
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12006,
+      "swap": false,
+      "opponent": "飞隼",
+      "winner": 1,
+      "score": [
+        13,
+        24
+      ],
+      "seconds": 90,
+      "firstCapture": 7.566666666666666,
+      "changes": 7,
+      "stats": [
+        {
+          "damage": 708,
+          "kills": 5,
+          "items": 1,
+          "inside": 1379
+        },
+        {
+          "damage": 830,
+          "kills": 6,
+          "items": 4,
+          "inside": 1669
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12006,
+      "swap": true,
+      "opponent": "飞隼",
+      "winner": 1,
+      "score": [
+        10,
+        18
+      ],
+      "seconds": 90,
+      "firstCapture": 8.033333333333333,
+      "changes": 9,
+      "stats": [
+        {
+          "damage": 766,
+          "kills": 5,
+          "items": 0,
+          "inside": 1417
+        },
+        {
+          "damage": 847,
+          "kills": 6,
+          "items": 4,
+          "inside": 1656
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12007,
+      "swap": false,
+      "opponent": "飞隼",
+      "winner": 1,
+      "score": [
+        9,
+        18
+      ],
+      "seconds": 90,
+      "firstCapture": 7.633333333333334,
+      "changes": 9,
+      "stats": [
+        {
+          "damage": 766,
+          "kills": 5,
+          "items": 1,
+          "inside": 1400
+        },
+        {
+          "damage": 906,
+          "kills": 7,
+          "items": 4,
+          "inside": 1635
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12007,
+      "swap": true,
+      "opponent": "飞隼",
+      "winner": 1,
+      "score": [
+        14,
+        17
+      ],
+      "seconds": 90,
+      "firstCapture": 7.866666666666666,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 720,
+          "kills": 5,
+          "items": 2,
+          "inside": 1410
+        },
+        {
+          "damage": 859,
+          "kills": 6,
+          "items": 3,
+          "inside": 1658
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12008,
+      "swap": false,
+      "opponent": "飞隼",
+      "winner": 1,
+      "score": [
+        7,
+        29
+      ],
+      "seconds": 90,
+      "firstCapture": 7.8,
+      "changes": 7,
+      "stats": [
+        {
+          "damage": 789,
+          "kills": 5,
+          "items": 0,
+          "inside": 1237
+        },
+        {
+          "damage": 877,
+          "kills": 7,
+          "items": 5,
+          "inside": 1646
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12008,
+      "swap": true,
+      "opponent": "飞隼",
+      "winner": 1,
+      "score": [
+        10,
+        19
+      ],
+      "seconds": 90,
+      "firstCapture": 7.9,
+      "changes": 9,
+      "stats": [
+        {
+          "damage": 847,
+          "kills": 5,
+          "items": 0,
+          "inside": 1414
+        },
+        {
+          "damage": 854,
+          "kills": 7,
+          "items": 5,
+          "inside": 1629
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12009,
+      "swap": false,
+      "opponent": "飞隼",
+      "winner": 0,
+      "score": [
+        16,
+        12
+      ],
+      "seconds": 90,
+      "firstCapture": 10.333333333333334,
+      "changes": 9,
+      "stats": [
+        {
+          "damage": 756,
+          "kills": 6,
+          "items": 1,
+          "inside": 1587
+        },
+        {
+          "damage": 731,
+          "kills": 5,
+          "items": 3,
+          "inside": 1469
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12009,
+      "swap": true,
+      "opponent": "飞隼",
+      "winner": 1,
+      "score": [
+        13,
+        16
+      ],
+      "seconds": 90,
+      "firstCapture": 9.833333333333334,
+      "changes": 7,
+      "stats": [
+        {
+          "damage": 795,
+          "kills": 5,
+          "items": 1,
+          "inside": 1543
+        },
+        {
+          "damage": 784,
+          "kills": 6,
+          "items": 5,
+          "inside": 1620
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12010,
+      "swap": false,
+      "opponent": "飞隼",
+      "winner": 1,
+      "score": [
+        14,
+        17
+      ],
+      "seconds": 90,
+      "firstCapture": 10.233333333333333,
+      "changes": 7,
+      "stats": [
+        {
+          "damage": 789,
+          "kills": 5,
+          "items": 0,
+          "inside": 1502
+        },
+        {
+          "damage": 732,
+          "kills": 6,
+          "items": 5,
+          "inside": 1633
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12010,
+      "swap": true,
+      "opponent": "飞隼",
+      "winner": 1,
+      "score": [
+        12,
+        19
+      ],
+      "seconds": 90,
+      "firstCapture": 9.533333333333333,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 795,
+          "kills": 5,
+          "items": 1,
+          "inside": 1416
+        },
+        {
+          "damage": 807,
+          "kills": 6,
+          "items": 4,
+          "inside": 1657
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12011,
+      "swap": false,
+      "opponent": "飞隼",
+      "winner": 0,
+      "score": [
+        20,
+        8
+      ],
+      "seconds": 90,
+      "firstCapture": 8.5,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 804,
+          "kills": 7,
+          "items": 3,
+          "inside": 1585
+        },
+        {
+          "damage": 875,
+          "kills": 5,
+          "items": 2,
+          "inside": 1389
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12011,
+      "swap": true,
+      "opponent": "飞隼",
+      "winner": 1,
+      "score": [
+        13,
+        18
+      ],
+      "seconds": 90,
+      "firstCapture": 7.866666666666666,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 824,
+          "kills": 5,
+          "items": 1,
+          "inside": 1414
+        },
+        {
+          "damage": 853,
+          "kills": 6,
+          "items": 5,
+          "inside": 1642
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12012,
+      "swap": false,
+      "opponent": "飞隼",
+      "winner": 1,
+      "score": [
+        9,
+        17
+      ],
+      "seconds": 90,
+      "firstCapture": 9.566666666666666,
+      "changes": 9,
+      "stats": [
+        {
+          "damage": 789,
+          "kills": 5,
+          "items": 0,
+          "inside": 1393
+        },
+        {
+          "damage": 854,
+          "kills": 7,
+          "items": 5,
+          "inside": 1634
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12012,
+      "swap": true,
+      "opponent": "飞隼",
+      "winner": 0,
+      "score": [
+        13,
+        12
+      ],
+      "seconds": 90,
+      "firstCapture": 10.266666666666667,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 808,
+          "kills": 6,
+          "items": 1,
+          "inside": 1392
+        },
+        {
+          "damage": 853,
+          "kills": 6,
+          "items": 4,
+          "inside": 1519
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12013,
+      "swap": false,
+      "opponent": "飞隼",
+      "winner": 1,
+      "score": [
+        8,
+        18
+      ],
+      "seconds": 90,
+      "firstCapture": 8.9,
+      "changes": 9,
+      "stats": [
+        {
+          "damage": 808,
+          "kills": 6,
+          "items": 0,
+          "inside": 1423
+        },
+        {
+          "damage": 847,
+          "kills": 6,
+          "items": 4,
+          "inside": 1500
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12013,
+      "swap": true,
+      "opponent": "飞隼",
+      "winner": 1,
+      "score": [
+        10,
+        23
+      ],
+      "seconds": 90,
+      "firstCapture": 9.533333333333333,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 860,
+          "kills": 6,
+          "items": 1,
+          "inside": 1430
+        },
+        {
+          "damage": 807,
+          "kills": 6,
+          "items": 5,
+          "inside": 1515
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12014,
+      "swap": false,
+      "opponent": "飞隼",
+      "winner": 1,
+      "score": [
+        13,
+        23
+      ],
+      "seconds": 90,
+      "firstCapture": 7.833333333333333,
+      "changes": 7,
+      "stats": [
+        {
+          "damage": 737,
+          "kills": 5,
+          "items": 1,
+          "inside": 1398
+        },
+        {
+          "damage": 906,
+          "kills": 7,
+          "items": 4,
+          "inside": 1662
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12014,
+      "swap": true,
+      "opponent": "飞隼",
+      "winner": 0,
+      "score": [
+        19,
+        13
+      ],
+      "seconds": 90,
+      "firstCapture": 7.833333333333333,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 804,
+          "kills": 7,
+          "items": 2,
+          "inside": 1576
+        },
+        {
+          "damage": 760,
+          "kills": 5,
+          "items": 2,
+          "inside": 1391
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12015,
+      "swap": false,
+      "opponent": "飞隼",
+      "winner": 1,
+      "score": [
+        7,
+        19
+      ],
+      "seconds": 90,
+      "firstCapture": 10.133333333333333,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 708,
+          "kills": 5,
+          "items": 0,
+          "inside": 1415
+        },
+        {
+          "damage": 801,
+          "kills": 6,
+          "items": 4,
+          "inside": 1733
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12015,
+      "swap": true,
+      "opponent": "飞隼",
+      "winner": 1,
+      "score": [
+        9,
+        19
+      ],
+      "seconds": 90,
+      "firstCapture": 9.4,
+      "changes": 9,
+      "stats": [
+        {
+          "damage": 789,
+          "kills": 5,
+          "items": 0,
+          "inside": 1423
+        },
+        {
+          "damage": 847,
+          "kills": 6,
+          "items": 5,
+          "inside": 1634
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12016,
+      "swap": false,
+      "opponent": "飞隼",
+      "winner": 1,
+      "score": [
+        12,
+        23
+      ],
+      "seconds": 90,
+      "firstCapture": 8.666666666666666,
+      "changes": 7,
+      "stats": [
+        {
+          "damage": 708,
+          "kills": 5,
+          "items": 1,
+          "inside": 1403
+        },
+        {
+          "damage": 830,
+          "kills": 6,
+          "items": 4,
+          "inside": 1695
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12016,
+      "swap": true,
+      "opponent": "飞隼",
+      "winner": 1,
+      "score": [
+        8,
+        19
+      ],
+      "seconds": 90,
+      "firstCapture": 9.2,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 708,
+          "kills": 5,
+          "items": 0,
+          "inside": 1425
+        },
+        {
+          "damage": 824,
+          "kills": 6,
+          "items": 4,
+          "inside": 1782
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12001,
+      "swap": false,
+      "opponent": "夜枭",
+      "winner": 1,
+      "score": [
+        11,
+        15
+      ],
+      "seconds": 90,
+      "firstCapture": 10.966666666666667,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 866,
+          "kills": 4,
+          "items": 2,
+          "inside": 1501
+        },
+        {
+          "damage": 836,
+          "kills": 6,
+          "items": 10,
+          "inside": 1685
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12001,
+      "swap": true,
+      "opponent": "夜枭",
+      "winner": 1,
+      "score": [
+        6,
+        30
+      ],
+      "seconds": 83.56666666666666,
+      "firstCapture": 11,
+      "changes": 4,
+      "stats": [
+        {
+          "damage": 790,
+          "kills": 3,
+          "items": 0,
+          "inside": 1150
+        },
+        {
+          "damage": 854,
+          "kills": 7,
+          "items": 10,
+          "inside": 1673
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12002,
+      "swap": false,
+      "opponent": "夜枭",
+      "winner": 1,
+      "score": [
+        3,
+        30
+      ],
+      "seconds": 63.766666666666666,
+      "firstCapture": 10.333333333333334,
+      "changes": 2,
+      "stats": [
+        {
+          "damage": 598,
+          "kills": 2,
+          "items": 0,
+          "inside": 677
+        },
+        {
+          "damage": 732,
+          "kills": 6,
+          "items": 9,
+          "inside": 1301
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12002,
+      "swap": true,
+      "opponent": "夜枭",
+      "winner": 0,
+      "score": [
+        12,
+        11
+      ],
+      "seconds": 90,
+      "firstCapture": 10.133333333333333,
+      "changes": 9,
+      "stats": [
+        {
+          "damage": 884,
+          "kills": 5,
+          "items": 3,
+          "inside": 1583
+        },
+        {
+          "damage": 849,
+          "kills": 5,
+          "items": 8,
+          "inside": 1532
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12003,
+      "swap": false,
+      "opponent": "夜枭",
+      "winner": 1,
+      "score": [
+        8,
+        27
+      ],
+      "seconds": 90,
+      "firstCapture": 10.3,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 784,
+          "kills": 3,
+          "items": 1,
+          "inside": 1264
+        },
+        {
+          "damage": 933,
+          "kills": 7,
+          "items": 12,
+          "inside": 1830
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12003,
+      "swap": true,
+      "opponent": "夜枭",
+      "winner": 1,
+      "score": [
+        7,
+        29
+      ],
+      "seconds": 90,
+      "firstCapture": 10.1,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 796,
+          "kills": 4,
+          "items": 1,
+          "inside": 1224
+        },
+        {
+          "damage": 1014,
+          "kills": 7,
+          "items": 11,
+          "inside": 1869
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12004,
+      "swap": false,
+      "opponent": "夜枭",
+      "winner": 1,
+      "score": [
+        7,
+        30
+      ],
+      "seconds": 86.36666666666666,
+      "firstCapture": 8.466666666666667,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 807,
+          "kills": 3,
+          "items": 0,
+          "inside": 1088
+        },
+        {
+          "damage": 976,
+          "kills": 8,
+          "items": 11,
+          "inside": 1753
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12004,
+      "swap": true,
+      "opponent": "夜枭",
+      "winner": 1,
+      "score": [
+        4,
+        30
+      ],
+      "seconds": 76.9,
+      "firstCapture": 9.9,
+      "changes": 4,
+      "stats": [
+        {
+          "damage": 726,
+          "kills": 3,
+          "items": 0,
+          "inside": 958
+        },
+        {
+          "damage": 854,
+          "kills": 7,
+          "items": 10,
+          "inside": 1505
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12005,
+      "swap": false,
+      "opponent": "夜枭",
+      "winner": 1,
+      "score": [
+        8,
+        30
+      ],
+      "seconds": 88.2,
+      "firstCapture": 8.566666666666666,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 836,
+          "kills": 3,
+          "items": 0,
+          "inside": 1143
+        },
+        {
+          "damage": 976,
+          "kills": 8,
+          "items": 11,
+          "inside": 1810
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12005,
+      "swap": true,
+      "opponent": "夜枭",
+      "winner": 1,
+      "score": [
+        5,
+        30
+      ],
+      "seconds": 76.83333333333333,
+      "firstCapture": 8.666666666666666,
+      "changes": 4,
+      "stats": [
+        {
+          "damage": 703,
+          "kills": 3,
+          "items": 1,
+          "inside": 943
+        },
+        {
+          "damage": 906,
+          "kills": 7,
+          "items": 9,
+          "inside": 1476
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12006,
+      "swap": false,
+      "opponent": "夜枭",
+      "winner": 1,
+      "score": [
+        8,
+        29
+      ],
+      "seconds": 90,
+      "firstCapture": 11.033333333333333,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 749,
+          "kills": 3,
+          "items": 0,
+          "inside": 1226
+        },
+        {
+          "damage": 976,
+          "kills": 8,
+          "items": 11,
+          "inside": 1855
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12006,
+      "swap": true,
+      "opponent": "夜枭",
+      "winner": 1,
+      "score": [
+        5,
+        30
+      ],
+      "seconds": 82.3,
+      "firstCapture": 10.466666666666667,
+      "changes": 4,
+      "stats": [
+        {
+          "damage": 790,
+          "kills": 3,
+          "items": 1,
+          "inside": 1149
+        },
+        {
+          "damage": 906,
+          "kills": 7,
+          "items": 11,
+          "inside": 1641
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12007,
+      "swap": false,
+      "opponent": "夜枭",
+      "winner": 1,
+      "score": [
+        10,
+        23
+      ],
+      "seconds": 90,
+      "firstCapture": 8.5,
+      "changes": 7,
+      "stats": [
+        {
+          "damage": 912,
+          "kills": 4,
+          "items": 1,
+          "inside": 1378
+        },
+        {
+          "damage": 906,
+          "kills": 7,
+          "items": 12,
+          "inside": 1671
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12007,
+      "swap": true,
+      "opponent": "夜枭",
+      "winner": 0,
+      "score": [
+        13,
+        12
+      ],
+      "seconds": 90,
+      "firstCapture": 8.466666666666667,
+      "changes": 9,
+      "stats": [
+        {
+          "damage": 832,
+          "kills": 5,
+          "items": 3,
+          "inside": 1598
+        },
+        {
+          "damage": 847,
+          "kills": 5,
+          "items": 7,
+          "inside": 1540
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12008,
+      "swap": false,
+      "opponent": "夜枭",
+      "winner": 1,
+      "score": [
+        10,
+        23
+      ],
+      "seconds": 90,
+      "firstCapture": 8.433333333333334,
+      "changes": 7,
+      "stats": [
+        {
+          "damage": 831,
+          "kills": 4,
+          "items": 1,
+          "inside": 1375
+        },
+        {
+          "damage": 906,
+          "kills": 7,
+          "items": 10,
+          "inside": 1684
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12008,
+      "swap": true,
+      "opponent": "夜枭",
+      "winner": 1,
+      "score": [
+        3,
+        30
+      ],
+      "seconds": 62.93333333333333,
+      "firstCapture": 8.7,
+      "changes": 2,
+      "stats": [
+        {
+          "damage": 464,
+          "kills": 1,
+          "items": 0,
+          "inside": 683
+        },
+        {
+          "damage": 732,
+          "kills": 6,
+          "items": 10,
+          "inside": 1483
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12009,
+      "swap": false,
+      "opponent": "夜枭",
+      "winner": 1,
+      "score": [
+        12,
+        17
+      ],
+      "seconds": 90,
+      "firstCapture": 10.133333333333333,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 918,
+          "kills": 4,
+          "items": 1,
+          "inside": 1381
+        },
+        {
+          "damage": 906,
+          "kills": 7,
+          "items": 10,
+          "inside": 1678
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12009,
+      "swap": true,
+      "opponent": "夜枭",
+      "winner": 1,
+      "score": [
+        8,
+        29
+      ],
+      "seconds": 90,
+      "firstCapture": 10.366666666666667,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 703,
+          "kills": 3,
+          "items": 2,
+          "inside": 1222
+        },
+        {
+          "damage": 1012,
+          "kills": 7,
+          "items": 10,
+          "inside": 1870
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12010,
+      "swap": false,
+      "opponent": "夜枭",
+      "winner": 1,
+      "score": [
+        11,
+        23
+      ],
+      "seconds": 90,
+      "firstCapture": 9.366666666666667,
+      "changes": 7,
+      "stats": [
+        {
+          "damage": 831,
+          "kills": 4,
+          "items": 1,
+          "inside": 1410
+        },
+        {
+          "damage": 892,
+          "kills": 6,
+          "items": 11,
+          "inside": 1645
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12010,
+      "swap": true,
+      "opponent": "夜枭",
+      "winner": 1,
+      "score": [
+        8,
+        28
+      ],
+      "seconds": 90,
+      "firstCapture": 9.733333333333333,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 837,
+          "kills": 4,
+          "items": 2,
+          "inside": 1259
+        },
+        {
+          "damage": 958,
+          "kills": 7,
+          "items": 10,
+          "inside": 1679
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12011,
+      "swap": false,
+      "opponent": "夜枭",
+      "winner": 1,
+      "score": [
+        14,
+        23
+      ],
+      "seconds": 90,
+      "firstCapture": 11.2,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 826,
+          "kills": 5,
+          "items": 2,
+          "inside": 1394
+        },
+        {
+          "damage": 917,
+          "kills": 6,
+          "items": 8,
+          "inside": 1686
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12011,
+      "swap": true,
+      "opponent": "夜枭",
+      "winner": 1,
+      "score": [
+        11,
+        23
+      ],
+      "seconds": 90,
+      "firstCapture": 10.1,
+      "changes": 7,
+      "stats": [
+        {
+          "damage": 825,
+          "kills": 4,
+          "items": 1,
+          "inside": 1429
+        },
+        {
+          "damage": 865,
+          "kills": 6,
+          "items": 11,
+          "inside": 1668
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12012,
+      "swap": false,
+      "opponent": "夜枭",
+      "winner": 1,
+      "score": [
+        15,
+        20
+      ],
+      "seconds": 90,
+      "firstCapture": 11.066666666666666,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 936,
+          "kills": 5,
+          "items": 1,
+          "inside": 1426
+        },
+        {
+          "damage": 838,
+          "kills": 6,
+          "items": 9,
+          "inside": 1465
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12012,
+      "swap": true,
+      "opponent": "夜枭",
+      "winner": 1,
+      "score": [
+        11,
+        18
+      ],
+      "seconds": 90,
+      "firstCapture": 10.6,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 814,
+          "kills": 4,
+          "items": 2,
+          "inside": 1409
+        },
+        {
+          "damage": 958,
+          "kills": 7,
+          "items": 10,
+          "inside": 1698
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12013,
+      "swap": false,
+      "opponent": "夜枭",
+      "winner": 1,
+      "score": [
+        3,
+        30
+      ],
+      "seconds": 64.06666666666666,
+      "firstCapture": 11,
+      "changes": 2,
+      "stats": [
+        {
+          "damage": 598,
+          "kills": 2,
+          "items": 0,
+          "inside": 703
+        },
+        {
+          "damage": 732,
+          "kills": 6,
+          "items": 9,
+          "inside": 1296
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12013,
+      "swap": true,
+      "opponent": "夜枭",
+      "winner": 0,
+      "score": [
+        12,
+        11
+      ],
+      "seconds": 90,
+      "firstCapture": 10.8,
+      "changes": 9,
+      "stats": [
+        {
+          "damage": 884,
+          "kills": 5,
+          "items": 2,
+          "inside": 1478
+        },
+        {
+          "damage": 836,
+          "kills": 6,
+          "items": 8,
+          "inside": 1520
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12014,
+      "swap": false,
+      "opponent": "夜枭",
+      "winner": 1,
+      "score": [
+        7,
+        30
+      ],
+      "seconds": 87.63333333333334,
+      "firstCapture": 8.6,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 778,
+          "kills": 3,
+          "items": 0,
+          "inside": 1166
+        },
+        {
+          "damage": 881,
+          "kills": 7,
+          "items": 12,
+          "inside": 1791
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12014,
+      "swap": true,
+      "opponent": "夜枭",
+      "winner": 1,
+      "score": [
+        4,
+        30
+      ],
+      "seconds": 72.8,
+      "firstCapture": 8.6,
+      "changes": 4,
+      "stats": [
+        {
+          "damage": 563,
+          "kills": 2,
+          "items": 0,
+          "inside": 844
+        },
+        {
+          "damage": 854,
+          "kills": 7,
+          "items": 10,
+          "inside": 1561
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12015,
+      "swap": false,
+      "opponent": "夜枭",
+      "winner": 1,
+      "score": [
+        7,
+        27
+      ],
+      "seconds": 90,
+      "firstCapture": 10.333333333333334,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 784,
+          "kills": 3,
+          "items": 1,
+          "inside": 1243
+        },
+        {
+          "damage": 960,
+          "kills": 7,
+          "items": 10,
+          "inside": 1863
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12015,
+      "swap": true,
+      "opponent": "夜枭",
+      "winner": 1,
+      "score": [
+        12,
+        28
+      ],
+      "seconds": 90,
+      "firstCapture": 10.466666666666667,
+      "changes": 4,
+      "stats": [
+        {
+          "damage": 942,
+          "kills": 5,
+          "items": 2,
+          "inside": 1202
+        },
+        {
+          "damage": 1039,
+          "kills": 7,
+          "items": 10,
+          "inside": 1506
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12016,
+      "swap": false,
+      "opponent": "夜枭",
+      "winner": 1,
+      "score": [
+        6,
+        28
+      ],
+      "seconds": 90,
+      "firstCapture": 8.7,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 807,
+          "kills": 3,
+          "items": 1,
+          "inside": 1238
+        },
+        {
+          "damage": 1014,
+          "kills": 7,
+          "items": 12,
+          "inside": 1856
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12016,
+      "swap": true,
+      "opponent": "夜枭",
+      "winner": 1,
+      "score": [
+        2,
+        30
+      ],
+      "seconds": 63,
+      "firstCapture": 8.966666666666667,
+      "changes": 2,
+      "stats": [
+        {
+          "damage": 511,
+          "kills": 2,
+          "items": 0,
+          "inside": 667
+        },
+        {
+          "damage": 732,
+          "kills": 6,
+          "items": 8,
+          "inside": 1293
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12001,
+      "swap": false,
+      "opponent": "熔炉",
+      "winner": 1,
+      "score": [
+        12,
+        25
+      ],
+      "seconds": 90,
+      "firstCapture": 9,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 778,
+          "kills": 4,
+          "items": 0,
+          "inside": 1257
+        },
+        {
+          "damage": 895,
+          "kills": 7,
+          "items": 2,
+          "inside": 1540
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12001,
+      "swap": true,
+      "opponent": "熔炉",
+      "winner": 1,
+      "score": [
+        9,
+        24
+      ],
+      "seconds": 90,
+      "firstCapture": 9,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 836,
+          "kills": 4,
+          "items": 0,
+          "inside": 1241
+        },
+        {
+          "damage": 936,
+          "kills": 7,
+          "items": 2,
+          "inside": 1620
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12002,
+      "swap": false,
+      "opponent": "熔炉",
+      "winner": 1,
+      "score": [
+        7,
+        30
+      ],
+      "seconds": 79.36666666666666,
+      "firstCapture": 7.3,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 740,
+          "kills": 3,
+          "items": 0,
+          "inside": 967
+        },
+        {
+          "damage": 854,
+          "kills": 7,
+          "items": 3,
+          "inside": 1518
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12002,
+      "swap": true,
+      "opponent": "熔炉",
+      "winner": 1,
+      "score": [
+        11,
+        23
+      ],
+      "seconds": 90,
+      "firstCapture": 7.3,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 830,
+          "kills": 4,
+          "items": 0,
+          "inside": 1289
+        },
+        {
+          "damage": 854,
+          "kills": 7,
+          "items": 3,
+          "inside": 1535
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12003,
+      "swap": false,
+      "opponent": "熔炉",
+      "winner": 1,
+      "score": [
+        8,
+        30
+      ],
+      "seconds": 89.26666666666667,
+      "firstCapture": 9.366666666666667,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 917,
+          "kills": 4,
+          "items": 0,
+          "inside": 1197
+        },
+        {
+          "damage": 976,
+          "kills": 8,
+          "items": 5,
+          "inside": 1464
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12003,
+      "swap": true,
+      "opponent": "熔炉",
+      "winner": 1,
+      "score": [
+        8,
+        29
+      ],
+      "seconds": 90,
+      "firstCapture": 9.366666666666667,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 926,
+          "kills": 5,
+          "items": 0,
+          "inside": 1263
+        },
+        {
+          "damage": 895,
+          "kills": 7,
+          "items": 5,
+          "inside": 1342
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12004,
+      "swap": false,
+      "opponent": "熔炉",
+      "winner": 1,
+      "score": [
+        12,
+        23
+      ],
+      "seconds": 90,
+      "firstCapture": 9.5,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 859,
+          "kills": 4,
+          "items": 0,
+          "inside": 1270
+        },
+        {
+          "damage": 895,
+          "kills": 7,
+          "items": 4,
+          "inside": 1571
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12004,
+      "swap": true,
+      "opponent": "熔炉",
+      "winner": 1,
+      "score": [
+        12,
+        18
+      ],
+      "seconds": 90,
+      "firstCapture": 9.2,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 926,
+          "kills": 5,
+          "items": 0,
+          "inside": 1462
+        },
+        {
+          "damage": 814,
+          "kills": 6,
+          "items": 3,
+          "inside": 1337
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12005,
+      "swap": false,
+      "opponent": "熔炉",
+      "winner": 1,
+      "score": [
+        14,
+        22
+      ],
+      "seconds": 90,
+      "firstCapture": 7.133333333333334,
+      "changes": 7,
+      "stats": [
+        {
+          "damage": 911,
+          "kills": 4,
+          "items": 0,
+          "inside": 1349
+        },
+        {
+          "damage": 854,
+          "kills": 7,
+          "items": 4,
+          "inside": 1508
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12005,
+      "swap": true,
+      "opponent": "熔炉",
+      "winner": 1,
+      "score": [
+        9,
+        29
+      ],
+      "seconds": 90,
+      "firstCapture": 7.133333333333334,
+      "changes": 7,
+      "stats": [
+        {
+          "damage": 888,
+          "kills": 4,
+          "items": 0,
+          "inside": 1240
+        },
+        {
+          "damage": 976,
+          "kills": 8,
+          "items": 4,
+          "inside": 1550
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12006,
+      "swap": false,
+      "opponent": "熔炉",
+      "winner": 1,
+      "score": [
+        9,
+        21
+      ],
+      "seconds": 90,
+      "firstCapture": 11.566666666666666,
+      "changes": 7,
+      "stats": [
+        {
+          "damage": 940,
+          "kills": 4,
+          "items": 0,
+          "inside": 1372
+        },
+        {
+          "damage": 854,
+          "kills": 7,
+          "items": 4,
+          "inside": 1557
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12006,
+      "swap": true,
+      "opponent": "熔炉",
+      "winner": 1,
+      "score": [
+        10,
+        24
+      ],
+      "seconds": 90,
+      "firstCapture": 9.4,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 859,
+          "kills": 4,
+          "items": 0,
+          "inside": 1291
+        },
+        {
+          "damage": 854,
+          "kills": 7,
+          "items": 3,
+          "inside": 1551
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12007,
+      "swap": false,
+      "opponent": "熔炉",
+      "winner": 1,
+      "score": [
+        10,
+        22
+      ],
+      "seconds": 90,
+      "firstCapture": 10,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 859,
+          "kills": 4,
+          "items": 0,
+          "inside": 1274
+        },
+        {
+          "damage": 854,
+          "kills": 7,
+          "items": 4,
+          "inside": 1573
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12007,
+      "swap": true,
+      "opponent": "熔炉",
+      "winner": 1,
+      "score": [
+        5,
+        30
+      ],
+      "seconds": 75.8,
+      "firstCapture": 9.5,
+      "changes": 4,
+      "stats": [
+        {
+          "damage": 769,
+          "kills": 3,
+          "items": 0,
+          "inside": 980
+        },
+        {
+          "damage": 854,
+          "kills": 7,
+          "items": 3,
+          "inside": 1372
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12008,
+      "swap": false,
+      "opponent": "熔炉",
+      "winner": 1,
+      "score": [
+        10,
+        29
+      ],
+      "seconds": 90,
+      "firstCapture": 7.066666666666666,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 978,
+          "kills": 5,
+          "items": 0,
+          "inside": 1256
+        },
+        {
+          "damage": 936,
+          "kills": 7,
+          "items": 4,
+          "inside": 1547
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12008,
+      "swap": true,
+      "opponent": "熔炉",
+      "winner": 1,
+      "score": [
+        7,
+        30
+      ],
+      "seconds": 79.8,
+      "firstCapture": 7.066666666666666,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 740,
+          "kills": 3,
+          "items": 0,
+          "inside": 980
+        },
+        {
+          "damage": 854,
+          "kills": 7,
+          "items": 3,
+          "inside": 1491
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12009,
+      "swap": false,
+      "opponent": "熔炉",
+      "winner": 1,
+      "score": [
+        12,
+        23
+      ],
+      "seconds": 90,
+      "firstCapture": 9.133333333333333,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 853,
+          "kills": 4,
+          "items": 0,
+          "inside": 1291
+        },
+        {
+          "damage": 854,
+          "kills": 7,
+          "items": 4,
+          "inside": 1530
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12009,
+      "swap": true,
+      "opponent": "熔炉",
+      "winner": 1,
+      "score": [
+        11,
+        19
+      ],
+      "seconds": 90,
+      "firstCapture": 9.133333333333333,
+      "changes": 9,
+      "stats": [
+        {
+          "damage": 926,
+          "kills": 5,
+          "items": 0,
+          "inside": 1452
+        },
+        {
+          "damage": 814,
+          "kills": 6,
+          "items": 3,
+          "inside": 1464
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12010,
+      "swap": false,
+      "opponent": "熔炉",
+      "winner": 1,
+      "score": [
+        10,
+        28
+      ],
+      "seconds": 90,
+      "firstCapture": 9.033333333333333,
+      "changes": 7,
+      "stats": [
+        {
+          "damage": 853,
+          "kills": 4,
+          "items": 0,
+          "inside": 1251
+        },
+        {
+          "damage": 936,
+          "kills": 7,
+          "items": 4,
+          "inside": 1644
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12010,
+      "swap": true,
+      "opponent": "熔炉",
+      "winner": 1,
+      "score": [
+        11,
+        25
+      ],
+      "seconds": 90,
+      "firstCapture": 9.033333333333333,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 871,
+          "kills": 4,
+          "items": 0,
+          "inside": 1256
+        },
+        {
+          "damage": 936,
+          "kills": 7,
+          "items": 3,
+          "inside": 1579
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12011,
+      "swap": false,
+      "opponent": "熔炉",
+      "winner": 1,
+      "score": [
+        12,
+        24
+      ],
+      "seconds": 90,
+      "firstCapture": 7.333333333333333,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 888,
+          "kills": 4,
+          "items": 0,
+          "inside": 1260
+        },
+        {
+          "damage": 895,
+          "kills": 7,
+          "items": 3,
+          "inside": 1578
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12011,
+      "swap": true,
+      "opponent": "熔炉",
+      "winner": 1,
+      "score": [
+        8,
+        30
+      ],
+      "seconds": 82.86666666666666,
+      "firstCapture": 7.333333333333333,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 769,
+          "kills": 3,
+          "items": 0,
+          "inside": 1049
+        },
+        {
+          "damage": 895,
+          "kills": 7,
+          "items": 4,
+          "inside": 1489
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12012,
+      "swap": false,
+      "opponent": "熔炉",
+      "winner": 1,
+      "score": [
+        10,
+        30
+      ],
+      "seconds": 84.3,
+      "firstCapture": 8.966666666666667,
+      "changes": 6,
+      "stats": [
+        {
+          "damage": 821,
+          "kills": 3,
+          "items": 0,
+          "inside": 1077
+        },
+        {
+          "damage": 895,
+          "kills": 7,
+          "items": 5,
+          "inside": 1549
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12012,
+      "swap": true,
+      "opponent": "熔炉",
+      "winner": 1,
+      "score": [
+        11,
+        24
+      ],
+      "seconds": 90,
+      "firstCapture": 8.966666666666667,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 836,
+          "kills": 4,
+          "items": 0,
+          "inside": 1249
+        },
+        {
+          "damage": 936,
+          "kills": 7,
+          "items": 3,
+          "inside": 1617
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12013,
+      "swap": false,
+      "opponent": "熔炉",
+      "winner": 1,
+      "score": [
+        14,
+        21
+      ],
+      "seconds": 90,
+      "firstCapture": 9.133333333333333,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 882,
+          "kills": 4,
+          "items": 0,
+          "inside": 1336
+        },
+        {
+          "damage": 854,
+          "kills": 7,
+          "items": 5,
+          "inside": 1553
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12013,
+      "swap": true,
+      "opponent": "熔炉",
+      "winner": 1,
+      "score": [
+        12,
+        23
+      ],
+      "seconds": 90,
+      "firstCapture": 9.133333333333333,
+      "changes": 7,
+      "stats": [
+        {
+          "damage": 880,
+          "kills": 5,
+          "items": 0,
+          "inside": 1394
+        },
+        {
+          "damage": 854,
+          "kills": 7,
+          "items": 2,
+          "inside": 1410
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12014,
+      "swap": false,
+      "opponent": "熔炉",
+      "winner": 1,
+      "score": [
+        9,
+        22
+      ],
+      "seconds": 90,
+      "firstCapture": 9.733333333333333,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 853,
+          "kills": 4,
+          "items": 0,
+          "inside": 1276
+        },
+        {
+          "damage": 854,
+          "kills": 7,
+          "items": 4,
+          "inside": 1537
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12014,
+      "swap": true,
+      "opponent": "熔炉",
+      "winner": 1,
+      "score": [
+        8,
+        22
+      ],
+      "seconds": 90,
+      "firstCapture": 9.7,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 888,
+          "kills": 4,
+          "items": 0,
+          "inside": 1253
+        },
+        {
+          "damage": 936,
+          "kills": 7,
+          "items": 3,
+          "inside": 1638
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12015,
+      "swap": false,
+      "opponent": "熔炉",
+      "winner": 1,
+      "score": [
+        10,
+        23
+      ],
+      "seconds": 90,
+      "firstCapture": 9.433333333333334,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 888,
+          "kills": 4,
+          "items": 0,
+          "inside": 1311
+        },
+        {
+          "damage": 854,
+          "kills": 7,
+          "items": 3,
+          "inside": 1588
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12015,
+      "swap": true,
+      "opponent": "熔炉",
+      "winner": 1,
+      "score": [
+        11,
+        24
+      ],
+      "seconds": 90,
+      "firstCapture": 9.433333333333334,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 923,
+          "kills": 4,
+          "items": 0,
+          "inside": 1270
+        },
+        {
+          "damage": 895,
+          "kills": 7,
+          "items": 4,
+          "inside": 1477
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12016,
+      "swap": false,
+      "opponent": "熔炉",
+      "winner": 1,
+      "score": [
+        9,
+        23
+      ],
+      "seconds": 90,
+      "firstCapture": 9.6,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 865,
+          "kills": 4,
+          "items": 0,
+          "inside": 1261
+        },
+        {
+          "damage": 895,
+          "kills": 7,
+          "items": 3,
+          "inside": 1578
+        }
+      ]
+    },
+    {
+      "rules": 1,
+      "seed": 12016,
+      "swap": true,
+      "opponent": "熔炉",
+      "winner": 1,
+      "score": [
+        11,
+        24
+      ],
+      "seconds": 90,
+      "firstCapture": 9.233333333333333,
+      "changes": 8,
+      "stats": [
+        {
+          "damage": 888,
+          "kills": 4,
+          "items": 0,
+          "inside": 1250
+        },
+        {
+          "damage": 895,
+          "kills": 7,
+          "items": 3,
+          "inside": 1598
+        }
+      ]
+    }
+  ]
+}
